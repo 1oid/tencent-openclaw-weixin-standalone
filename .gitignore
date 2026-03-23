@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build/test artifacts
+dist/
+coverage/
+*.tsbuildinfo
+
+# local env/debug
+.env
+.env.*
+*.log
+
+# editor/os
+.DS_Store
+.idea/
